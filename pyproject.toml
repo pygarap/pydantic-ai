@@ -73,6 +73,7 @@ pydantic-ai-examples = { workspace = true }
 
 [tool.uv.workspace]
 members = [
+    "pydantic_ai",
     "pydantic_ai_slim",
     "pydantic_evals",
     "pydantic_graph",
